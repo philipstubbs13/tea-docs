@@ -448,6 +448,10 @@ export default defineConfig({
               label: "State Machines in JavaScript",
               link: "/notes/state-machines-javascript",
             },
+            {
+              label: "Job Hunting in the Age of AI",
+              link: "/notes/job-hunting-in-the-age-of-ai",
+            },
           ],
         },
       ],
