@@ -7,3 +7,5 @@ description: A guide in my new Starlight docs site.
 
 * <https://cdn.master.dev/resources/2026-11-11-getting-a-job-v4/job-hunting-ai-slides.pdf>
 * <https://github.com/Vets-Who-Code/ai-era-job-kit>
+* <https://careerservices.fas.harvard.edu/resources/hes-create-impactful-resumes-and-cover-letters/>
+* <https://careerservices.fas.harvard.edu/resources/category/resume-cv-cover-letter-templates/>
