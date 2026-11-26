@@ -13,3 +13,4 @@ description: A guide in my new Starlight docs site.
 * <https://jerome.codes/>
 * <https://vetswhocode.io/portfolio-checklist>
 * <https://sensible.com/dont-make-me-think/>
+* <https://github.com/latent-spaces/brag>
