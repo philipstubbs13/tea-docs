@@ -12,3 +12,4 @@ description: A guide in my new Starlight docs site.
 * <https://github.com/jeromehardaway>
 * <https://jerome.codes/>
 * <https://vetswhocode.io/portfolio-checklist>
+* <https://sensible.com/dont-make-me-think/>
