@@ -11,3 +11,4 @@ description: A guide in my new Starlight docs site.
 * <https://careerservices.fas.harvard.edu/resources/category/resume-cv-cover-letter-templates/>
 * <https://github.com/jeromehardaway>
 * <https://jerome.codes/>
+* <https://vetswhocode.io/portfolio-checklist>
