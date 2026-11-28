@@ -452,6 +452,10 @@ export default defineConfig({
               label: "Job Hunting in the Age of AI",
               link: "/notes/job-hunting-in-the-age-of-ai",
             },
+            {
+              label: "C Fundamentals",
+              link: "/notes/c-fundamentals",
+            },
           ],
         },
       ],
