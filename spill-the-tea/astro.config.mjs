@@ -456,6 +456,10 @@ export default defineConfig({
               label: "C Fundamentals",
               link: "/notes/c-fundamentals",
             },
+            {
+              label: "Django Fundamentals",
+              link: "/notes/django-fundamentals",
+            },
           ],
         },
       ],
