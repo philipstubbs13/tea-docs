@@ -460,6 +460,10 @@ export default defineConfig({
               label: "Django Fundamentals",
               link: "/notes/django-fundamentals",
             },
+            {
+              label: "Advanced Angular",
+              link: "/notes/advanced-angular",
+            },
           ],
         },
       ],
