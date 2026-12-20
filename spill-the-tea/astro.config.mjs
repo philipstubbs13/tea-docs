@@ -464,6 +464,10 @@ export default defineConfig({
               label: "Advanced Angular",
               link: "/notes/advanced-angular",
             },
+            {
+              label: "AI Agent Fundamentals",
+              link: "/notes/ai-agent-fundamentals",
+            },
           ],
         },
       ],
