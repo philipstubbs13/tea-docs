@@ -7,3 +7,4 @@ description: A guide in my new Starlight docs site.
 
 * <https://mcp.holt.courses/>
 * <https://github.com/btholt/mcp-issue-tracker>
+* <https://replit.com/>
