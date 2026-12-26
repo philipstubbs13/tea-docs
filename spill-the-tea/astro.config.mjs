@@ -468,6 +468,10 @@ export default defineConfig({
               label: "AI Agent Fundamentals",
               link: "/notes/ai-agent-fundamentals",
             },
+            {
+              label: "Intro to MCP",
+              link: "/notes/intro-to-mcp",
+            },
           ],
         },
       ],
