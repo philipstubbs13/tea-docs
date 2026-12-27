@@ -472,6 +472,10 @@ export default defineConfig({
               label: "Intro to MCP",
               link: "/notes/intro-to-mcp",
             },
+            {
+              label: "Applied AI Engineering Fundamentals",
+              link: "/notes/applied-ai-engineering-fundamentals",
+            },
           ],
         },
       ],
