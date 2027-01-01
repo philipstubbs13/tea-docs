@@ -476,6 +476,10 @@ export default defineConfig({
               label: "Applied AI Engineering Fundamentals",
               link: "/notes/applied-ai-engineering-fundamentals",
             },
+            {
+              label: "Harness Engineering & Agent Orchestration",
+              link: "/notes/harness-engineering-agent-orchestration",
+            },
           ],
         },
       ],
